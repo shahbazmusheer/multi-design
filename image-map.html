@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .container {
+            position: relative;
+            width: 400px;
+        }
+
+        .container img {
+            width: 100%;
+        }
+
+        /* overlay areas */
+        .map_item {
+            position: absolute;
+            border: 2px solid transparent;
+        }
+
+        /* hover effect */
+        .map_item:hover {
+            border: 2px solid red;
+            background: rgba(255, 0, 0, 0.3);
+        }
+
+        /* specific areas */
+        .computer {
+            left: 34px;
+            top: 44px;
+            width: 236px;
+            height: 306px;
+        }
+
+        .phone {
+            left: 290px;
+            top: 172px;
+            width: 43px;
+            height: 78px;
+        }
+
+        .cup {
+            left: 293px;
+            top: 256px;
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Image Maps</h2>
+
+    <div class="container">
+        <img src="assets/images/workplace.jpg" usemap="#workplacemap">
+
+        <map name="workplacemap">
+            <area shape="rect" class="map_item computer" title="Computer" coords="34,44,270,350" alt="Computer"
+                href="computer.htm">
+            <area shape="rect" class="map_item phone" title="Phone" coords="290,172,333,250" alt="Phone"
+                href="phone.htm">
+            <area shape="circle" class="map_item cup" title="Cup of Coffee" coords="337,300,44" alt="Cup of coffee"
+                href="coffee.htm">
+        </map>
+    </div>
+
+</body>
+
+</html>
